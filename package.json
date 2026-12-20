@@ -1,0 +1,14 @@
+{
+  "name": "learning-hub",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs"},
+  "dependencies": {
+    "marked": "^15.0.0",
+    "sanitize-html": "^2.17.0",
+    "highlight.js": "^11.11.0",
+    "katex": "^0.16.22",
+    "dompurify": "^3.2.6",
+    "playwright": "^1.55.0"
+  }
+}
